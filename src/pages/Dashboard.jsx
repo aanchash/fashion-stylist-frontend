@@ -242,7 +242,7 @@ ${look.stylistTip}`;
       formData.append("face", file);
 
       const response = await axios.post(
-        "http://127.0.0.1:8000/analyze-face",
+        "https://fashion-stylist-backend.onrender.com/analyze-face",
         formData
       );
 
@@ -291,7 +291,7 @@ ${look.stylistTip}`;
       if (faceFile) formData.append("face", faceFile);
       wardrobeFiles.forEach((file) => formData.append("wardrobe", file));
 
-      const response = await fetch("http://127.0.0.1:8000/recommend", { method: "POST", body: formData });
+      const response = await fetch("https://fashion-stylist-backend.onrender.com/recommend", { method: "POST", body: formData });
       const data = await response.json();
       setRecommendation(data);
       showToast("🎉 Your style is ready!");
