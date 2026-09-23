@@ -1,0 +1,18 @@
+export const COLOR_MAP = {
+  White: "#FFFFFF",
+  "Olive Green": "#708238",
+  Charcoal: "#36454F",
+  Beige: "#F5F5DC",
+  "Navy Blue": "#000080",
+  Cream: "#FFFDD0",
+  Brown: "#8B4513",
+  Grey: "#808080",
+  Burgundy: "#800020",
+  Black: "#000000",
+  Silver: "#C0C0C0",
+  Emerald: "#50C878",
+  Ivory: "#FFFFF0",
+  Gold: "#D4AF37",
+  "Forest Green": "#228B22",
+  "Midnight Blue": "#191970",
+};
